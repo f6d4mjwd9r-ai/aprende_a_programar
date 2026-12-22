@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon-aprende.svg">
+    <title>Errores comunes de Java | Aprende a programar</title>
+    <meta name="description" content="Aprende a reconocer y corregir errores comunes de compilación y ejecución en Java.">
+    <link rel="stylesheet" href="estilo.css?v=20261024-mejoras">
+    <script src="chatbot.js?v=20261019" defer></script>
+</head>
+<body>
+    <nav><div class="tituloprincipal"><p class="marca-sitio">Programación básica</p></div><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="java.html" aria-current="page">Java</a></li><li><a href="python.html">Python</a></li><li><a href="fundamentos.html">Comparar fundamentos</a></li><li><a href="tutoriales.html">Comparar tutoriales</a></li><li><a href="ejercicios.html">Retos compartidos</a></li><li><a href="errores.html">Errores compartidos</a></li></ul></nav>
+    <header class="header page-banner"><img class="logo-sitio" src="logo-aprende-programar.svg" alt="Aprende Java"></header>
+    <main><section class="seccion errores"><div class="contenedor">
+        <p class="sobrelinea"><a href="java.html">Ruta Java</a> · Errores comunes</p>
+        <p class="nota-codigo">Java: <a href="java-fundamentos.html">Fundamentos</a> · <a href="java-tutoriales.html">Tutoriales</a> · <a href="java-ejercicios.html">Ejercicios</a> · <a href="java-errores.html">Errores comunes</a></p>
+        <h1>Errores comunes de Java</h1>
+        <p class="introduccion">Lee el mensaje del compilador, localiza la línea señalada y revisa los nombres, tipos y límites que aparecen en ella.</p>
+        <dl class="errores-grid">
+            <div><dt><code>cannot find symbol</code></dt><dd><pre><code>System.out.println(nombre);</code></pre><p>Java no encuentra la variable. Declárala antes de usarla: <code>String nombre = "Ana";</code>.</p></dd></div>
+            <div><dt><code>'; expected</code></dt><dd><pre><code>int edad = 20</code></pre><p>Falta el punto y coma al final: <code>int edad = 20;</code>.</p></dd></div>
+            <div><dt><code>incompatible types</code></dt><dd><pre><code>int edad = "veinte";</code></pre><p>El texto no se puede guardar directamente en un entero. Usa un número, como <code>int edad = 20;</code>, o cambia el tipo a <code>String</code>.</p></dd></div>
+            <div><dt><code>ArrayIndexOutOfBoundsException</code></dt><dd><pre><code>int[] datos = {4, 9};
+System.out.println(datos[2]);</code></pre><p>Los índices empiezan en cero; ese arreglo solo tiene posiciones 0 y 1. Comprueba el tamaño antes de acceder.</p></dd></div>
+            <div><dt><code>NullPointerException</code></dt><dd><pre><code>String nombre = null;
+System.out.println(nombre.length());</code></pre><p>Se llamó un método sobre una referencia sin objeto. Asigna un texto o comprueba que <code>nombre != null</code> antes de usarlo.</p></dd></div>
+            <div><dt>Usar <code>=</code> para comparar</dt><dd><p>En una condición, usa <code>==</code> para comparar valores primitivos, no <code>=</code>, que asigna un valor.</p><pre><code>if (edad == 20) {
+    System.out.println("Tiene 20 años");
+}</code></pre></dd></div>
+        </dl>
+        <p class="nota-codigo">Repasa <a href="java-fundamentos.html">fundamentos Java</a> o practica con los <a href="java-ejercicios.html">ejercicios Java</a>.</p>
+    </div></section></main>
+    <footer><div class="footer-contenido"><div class="footer-contacto"><p>Errores comunes · Java</p></div><img class="footer-programacion" src="icono-programacion.svg" alt="Símbolo de programación"></div></footer>
+</body>
+</html>

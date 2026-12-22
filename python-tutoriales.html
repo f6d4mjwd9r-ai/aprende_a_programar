@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon-aprende.svg">
+    <title>Tutoriales de Python | Aprende a programar</title>
+    <meta name="description" content="Sigue tutoriales de Python paso a paso: condiciones, promedios, ciclos y listas.">
+    <link rel="stylesheet" href="estilo.css?v=20261024-mejoras">
+    <script src="chatbot.js?v=20261019" defer></script>
+</head>
+<body>
+    <nav><div class="tituloprincipal"><p class="marca-sitio">Programación básica</p></div><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="java.html">Java</a></li><li><a href="python.html" aria-current="page">Python</a></li><li><a href="fundamentos.html">Comparar fundamentos</a></li><li><a href="tutoriales.html">Comparar tutoriales</a></li><li><a href="ejercicios.html">Retos compartidos</a></li><li><a href="errores.html">Errores compartidos</a></li></ul></nav>
+    <header class="header page-banner"><img class="logo-sitio" src="logo-aprende-programar.svg" alt="Aprende Python"></header>
+    <main><section class="seccion tutoriales"><div class="contenedor">
+        <p class="sobrelinea"><a href="python.html">Ruta Python</a> · Tutoriales</p>
+        <p class="nota-codigo">Python: <a href="python-fundamentos.html">Fundamentos</a> · <a href="python-tutoriales.html">Tutoriales</a> · <a href="python-ejercicios.html">Ejercicios</a> · <a href="python-errores.html">Errores comunes</a></p>
+        <h1>Tutoriales paso a paso de Python</h1>
+        <p class="introduccion">Sigue la entrada, el proceso y el resultado. Guarda cada ejemplo en un archivo con extensión <code>.py</code>.</p>
+        <div class="tutoriales-grid">
+            <article class="tutorial-ejemplo"><h2>1. Saber si un número es par</h2><ol class="lista-pasos"><li><strong>Entrada</strong><span>Lee un entero.</span></li><li><strong>Proceso</strong><span>Calcula el residuo al dividirlo entre 2.</span></li><li><strong>Salida</strong><span>Indica si el residuo es cero.</span></li></ol><div class="tutorial-codigo"><h3>Python</h3><pre><code>numero = int(input("Escribe un número: "))
+print(numero % 2 == 0)</code></pre></div><p class="nota-codigo">Con la entrada <code>8</code>, muestra <code>True</code>.</p></article>
+            <article class="tutorial-ejemplo"><h2>2. Calcular un promedio</h2><ol class="lista-pasos"><li><strong>Entrada</strong><span>Lee dos notas decimales.</span></li><li><strong>Proceso</strong><span>Súmalas y divide entre dos.</span></li><li><strong>Salida</strong><span>Muestra el promedio.</span></li></ol><div class="tutorial-codigo"><h3>Python</h3><pre><code>nota1 = float(input("Primera nota: "))
+nota2 = float(input("Segunda nota: "))
+print((nota1 + nota2) / 2)</code></pre></div><p class="nota-codigo">Con <code>8</code> y <code>10</code>, muestra <code>9.0</code>.</p></article>
+            <article class="tutorial-ejemplo"><h2>3. Sumar con un ciclo</h2><ol class="lista-pasos"><li><strong>Inicio</strong><span>Empieza en cero.</span></li><li><strong>Repetición</strong><span>Suma del 1 al 5.</span></li><li><strong>Salida</strong><span>Muestra el total.</span></li></ol><div class="tutorial-codigo"><h3>Python</h3><pre><code>total = 0
+for numero in range(1, 6):
+    total += numero
+print(total)</code></pre></div><p class="nota-codigo">El resultado es <code>15</code>.</p></article>
+            <article class="tutorial-ejemplo"><h2>4. Recorrer una lista</h2><ol class="lista-pasos"><li><strong>Datos</strong><span>Guarda varios números.</span></li><li><strong>Recorrido</strong><span>Visita cada elemento.</span></li><li><strong>Resultado</strong><span>Acumula la suma.</span></li></ol><div class="tutorial-codigo"><h3>Python</h3><pre><code>numeros = [4, 9, 2]
+total = 0
+for numero in numeros:
+    total += numero
+print(total)</code></pre></div><p class="nota-codigo">La suma es <code>15</code>.</p></article>
+        </div>
+        <p class="nota-codigo">Sigue con los <a href="python-ejercicios.html">ejercicios Python</a> o vuelve a los <a href="python-fundamentos.html">fundamentos de Python</a>.</p>
+    </div></section></main>
+    <footer><div class="footer-contenido"><div class="footer-contacto"><p>Tutoriales · Python</p></div><img class="footer-programacion" src="icono-programacion.svg" alt="Símbolo de programación"></div></footer>
+</body>
+</html>

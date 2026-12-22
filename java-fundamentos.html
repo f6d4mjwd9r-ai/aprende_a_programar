@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon-aprende.svg">
+    <title>Fundamentos de Java | Aprende a programar</title>
+    <meta name="description" content="Aprende los fundamentos de Java con ejemplos de variables, entrada, condiciones, ciclos y métodos.">
+    <link rel="stylesheet" href="estilo.css?v=20261024-mejoras">
+</head>
+<body>
+    <nav><div class="tituloprincipal"><p class="marca-sitio">Programación básica</p></div><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="java.html" aria-current="page">Java</a></li><li><a href="python.html">Python</a></li><li><a href="fundamentos.html">Comparar fundamentos</a></li><li><a href="tutoriales.html">Comparar tutoriales</a></li><li><a href="ejercicios.html">Retos compartidos</a></li><li><a href="errores.html">Errores compartidos</a></li></ul></nav>
+    <header class="header page-banner"><img class="logo-sitio" src="logo-aprende-programar.svg" alt="Aprende Java"></header>
+    <main><section class="seccion tutoriales"><div class="contenedor">
+        <p class="sobrelinea"><a href="java.html">Ruta Java</a> · Fundamentos</p>
+        <p class="nota-codigo">Java: <a href="java-fundamentos.html">Fundamentos</a> · <a href="java-tutoriales.html">Tutoriales</a> · <a href="java-ejercicios.html">Ejercicios</a> · <a href="java-errores.html">Errores comunes</a></p>
+        <h1>Fundamentos de Java</h1>
+        <p class="introduccion">Empieza con la estructura de un programa Java y avanza por sus ideas principales. Cada ejemplo es Java y se puede probar en un archivo <code>Main.java</code>.</p>
+        <div class="tutoriales-grid">
+            <article class="tutorial-ejemplo"><h2>Variables y tipos</h2><p>Declara el tipo antes del nombre de la variable.</p><div class="tutorial-codigo"><pre><code>public class Main {
+    public static void main(String[] args) {
+        int edad = 20;
+        double precio = 4.5;
+        String nombre = "Ana";
+        boolean activo = true;
+        System.out.println(nombre + ": " + edad);
+    }
+}</code></pre></div></article>
+            <article class="tutorial-ejemplo"><h2>Entrada de datos</h2><p>Usa <code>Scanner</code> para leer un entero de la consola.</p><div class="tutorial-codigo"><pre><code>import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner entrada = new Scanner(System.in);
+        int edad = entrada.nextInt();
+        System.out.println(edad);
+        entrada.close();
+    }
+}</code></pre></div></article>
+            <article class="tutorial-ejemplo"><h2>Condiciones y ciclos</h2><p>Combina una condición con un ciclo para procesar varios números.</p><div class="tutorial-codigo"><pre><code>public class Main {
+    public static void main(String[] args) {
+        for (int numero = 1; numero &lt;= 5; numero++) {
+            if (numero % 2 == 0) {
+                System.out.println(numero + " es par");
+            }
+        }
+    }
+}</code></pre></div></article>
+            <article class="tutorial-ejemplo"><h2>Métodos</h2><p>Un método con valor de retorno calcula y entrega un resultado.</p><div class="tutorial-codigo"><pre><code>public class Main {
+    static int sumar(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(sumar(3, 4));
+    }
+}</code></pre></div></article>
+        </div>
+        <p class="nota-codigo">Continúa con <a href="java-tutoriales.html">tutoriales Java</a>, pasa a <a href="java-ejercicios.html">ejercicios Java</a> o consulta <a href="java-errores.html">errores comunes de Java</a>.</p>
+    </div></section></main>
+    <footer><div class="footer-contenido"><div class="footer-contacto"><p>Fundamentos · Java</p></div><img class="footer-programacion" src="icono-programacion.svg" alt="Símbolo de programación"></div></footer>
+</body>
+</html>

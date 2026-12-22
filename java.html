@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon-aprende.svg">
+    <title>Aprende Java | Aprende a programar</title>
+    <meta name="description" content="Sigue un recorrido independiente para aprender Java desde cero, con ejemplos de variables, entrada, condiciones y ciclos.">
+    <link rel="stylesheet" href="estilo.css?v=20261024-mejoras">
+    <script src="chatbot.js?v=20261019" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="tituloprincipal"><p class="marca-sitio">Programación básica</p></div>
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="java.html" aria-current="page">Java</a></li>
+            <li><a href="python.html">Python</a></li>
+            <li><a href="fundamentos.html">Fundamentos</a></li>
+            <li><a href="tutoriales.html">Tutoriales</a></li>
+            <li><a href="ejercicios.html">Ejercicios</a></li>
+            <li><a href="errores.html">Errores comunes</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+        </ul>
+    </nav>
+    <header class="header page-banner">
+        <img class="logo-sitio" src="logo-aprende-programar.svg" alt="Aprende a programar">
+    </header>
+    <main>
+        <section class="seccion tutoriales">
+            <div class="contenedor">
+                <p class="sobrelinea">Recorrido de Java</p>
+                <h1>Aprende Java paso a paso</h1>
+                <p class="introduccion">En esta ruta los ejemplos son de Java. Los programas empiezan con una clase y el método <code>main</code>; escribe las instrucciones dentro de ese método y guarda cada ejemplo con el nombre <code>Main.java</code>.</p>
+                <h2>Secciones de Java</h2>
+                <div class="temas-grid">
+                    <article class="tema"><h3><a href="java-fundamentos.html">Fundamentos de Java</a></h3><p>Variables, entrada de datos, decisiones, ciclos y métodos.</p></article>
+                    <article class="tema"><h3><a href="java-tutoriales.html">Tutoriales de Java</a></h3><p>Ejemplos guiados, paso a paso, escritos en Java.</p></article>
+                    <article class="tema"><h3><a href="java-ejercicios.html">Ejercicios de Java</a></h3><p>Practica con retos y consulta las soluciones Java.</p></article>
+                    <article class="tema"><h3><a href="java-errores.html">Errores comunes de Java</a></h3><p>Reconoce errores del compilador y aprende a corregirlos.</p></article>
+                </div>
+                <div class="tutoriales-grid">
+                    <article class="tutorial-ejemplo">
+                        <h2>1. Variables y salida</h2>
+                        <p>Declara el tipo de cada variable y muestra un resultado con <code>System.out.println</code>.</p>
+                        <div class="tutorial-codigo">
+                            <h3>Java</h3>
+                            <pre><code>public class Main {
+    public static void main(String[] args) {
+        int edad = 20;
+        System.out.println("Edad: " + edad);
+    }
+}</code></pre>
+                        </div>
+                        <p class="nota-codigo">Aquí <code>int</code> indica que <code>edad</code> guarda un número entero.</p>
+                    </article>
+                    <article class="tutorial-ejemplo">
+                        <h2>2. Leer datos y decidir</h2>
+                        <p><code>Scanner</code> permite leer desde la consola; <code>if</code> y <code>else</code> eligen qué hacer.</p>
+                        <div class="tutorial-codigo">
+                            <h3>Java</h3>
+                            <pre><code>import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner entrada = new Scanner(System.in);
+        int edad = entrada.nextInt();
+
+        if (edad >= 18) {
+            System.out.println("Mayor de edad");
+        } else {
+            System.out.println("Menor de edad");
+        }
+        entrada.close();
+    }
+}</code></pre>
+                        </div>
+                    </article>
+                    <article class="tutorial-ejemplo">
+                        <h2>3. Repetir instrucciones</h2>
+                        <p>Un ciclo <code>for</code> repite el bloque para cada número del 1 al 5.</p>
+                        <div class="tutorial-codigo">
+                            <h3>Java</h3>
+                            <pre><code>public class Main {
+    public static void main(String[] args) {
+        int total = 0;
+        for (int numero = 1; numero &lt;= 5; numero++) {
+            total += numero;
+        }
+        System.out.println(total);
+    }
+}</code></pre>
+                        </div>
+                        <p class="nota-codigo">El resultado es <code>15</code>.</p>
+                    </article>
+                </div>
+                <p class="introduccion">Continúa con las <a href="instalacion.html">instrucciones para instalar Java</a>, practica con los <a href="java-ejercicios.html">ejercicios de Java</a> o repasa los <a href="java-fundamentos.html">fundamentos de Java</a>.</p>
+                <p class="nota-codigo">También puedes <a href="tutoriales.html">comparar Java con Python</a> en los tutoriales.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-contenido">
+            <div class="footer-contacto"><p>Aprende a programar · Java</p></div>
+            <img class="footer-programacion" src="icono-programacion.svg" alt="Símbolo de programación">
+        </div>
+    </footer>
+</body>
+</html>

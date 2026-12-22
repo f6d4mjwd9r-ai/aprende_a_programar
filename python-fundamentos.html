@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon-aprende.svg">
+    <title>Fundamentos de Python | Aprende a programar</title>
+    <meta name="description" content="Aprende los fundamentos de Python con ejemplos de variables, entrada, condiciones, ciclos y funciones.">
+    <link rel="stylesheet" href="estilo.css?v=20261024-mejoras">
+</head>
+<body>
+    <nav><div class="tituloprincipal"><p class="marca-sitio">Programación básica</p></div><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="java.html">Java</a></li><li><a href="python.html" aria-current="page">Python</a></li><li><a href="fundamentos.html">Comparar fundamentos</a></li><li><a href="tutoriales.html">Comparar tutoriales</a></li><li><a href="ejercicios.html">Retos compartidos</a></li><li><a href="errores.html">Errores compartidos</a></li></ul></nav>
+    <header class="header page-banner"><img class="logo-sitio" src="logo-aprende-programar.svg" alt="Aprende Python"></header>
+    <main><section class="seccion tutoriales"><div class="contenedor">
+        <p class="sobrelinea"><a href="python.html">Ruta Python</a> · Fundamentos</p>
+        <p class="nota-codigo">Python: <a href="python-fundamentos.html">Fundamentos</a> · <a href="python-tutoriales.html">Tutoriales</a> · <a href="python-ejercicios.html">Ejercicios</a> · <a href="python-errores.html">Errores comunes</a></p>
+        <h1>Fundamentos de Python</h1>
+        <p class="introduccion">Aprende los conceptos principales con ejemplos escritos solo en Python. Guarda los programas con extensión <code>.py</code> y usa sangría para marcar los bloques.</p>
+        <div class="tutoriales-grid">
+            <article class="tutorial-ejemplo"><h2>Variables y tipos</h2><p>Asigna valores; Python determina el tipo a partir del valor.</p><div class="tutorial-codigo"><pre><code>edad = 20
+precio = 4.5
+nombre = "Ana"
+activo = True
+print(f"{nombre}: {edad}")</code></pre></div></article>
+            <article class="tutorial-ejemplo"><h2>Entrada de datos</h2><p><code>input()</code> devuelve texto; conviértelo a entero para hacer cálculos.</p><div class="tutorial-codigo"><pre><code>edad = int(input("¿Cuántos años tienes? "))
+print(edad)</code></pre></div></article>
+            <article class="tutorial-ejemplo"><h2>Condiciones y ciclos</h2><p>Prueba cada número y muestra los pares.</p><div class="tutorial-codigo"><pre><code>for numero in range(1, 6):
+    if numero % 2 == 0:
+        print(f"{numero} es par")</code></pre></div></article>
+            <article class="tutorial-ejemplo"><h2>Funciones</h2><p>Una función puede recibir datos y devolver un resultado.</p><div class="tutorial-codigo"><pre><code>def sumar(a, b):
+    return a + b
+
+print(sumar(3, 4))</code></pre></div></article>
+        </div>
+        <p class="nota-codigo">Continúa con <a href="python-tutoriales.html">tutoriales Python</a>, pasa a <a href="python-ejercicios.html">ejercicios Python</a> o consulta <a href="python-errores.html">errores comunes de Python</a>.</p>
+    </div></section></main>
+    <footer><div class="footer-contenido"><div class="footer-contacto"><p>Fundamentos · Python</p></div><img class="footer-programacion" src="icono-programacion.svg" alt="Símbolo de programación"></div></footer>
+</body>
+</html>

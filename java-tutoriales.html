@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon-aprende.svg">
+    <title>Tutoriales de Java | Aprende a programar</title>
+    <meta name="description" content="Sigue tutoriales de Java paso a paso: condiciones, promedios, ciclos y arreglos.">
+    <link rel="stylesheet" href="estilo.css?v=20261024-mejoras">
+    <script src="chatbot.js?v=20261019" defer></script>
+</head>
+<body>
+    <nav><div class="tituloprincipal"><p class="marca-sitio">Programación básica</p></div><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="java.html" aria-current="page">Java</a></li><li><a href="python.html">Python</a></li><li><a href="fundamentos.html">Comparar fundamentos</a></li><li><a href="tutoriales.html">Comparar tutoriales</a></li><li><a href="ejercicios.html">Retos compartidos</a></li><li><a href="errores.html">Errores compartidos</a></li></ul></nav>
+    <header class="header page-banner"><img class="logo-sitio" src="logo-aprende-programar.svg" alt="Aprende Java"></header>
+    <main><section class="seccion tutoriales"><div class="contenedor">
+        <p class="sobrelinea"><a href="java.html">Ruta Java</a> · Tutoriales</p>
+        <p class="nota-codigo">Java: <a href="java-fundamentos.html">Fundamentos</a> · <a href="java-tutoriales.html">Tutoriales</a> · <a href="java-ejercicios.html">Ejercicios</a> · <a href="java-errores.html">Errores comunes</a></p>
+        <h1>Tutoriales paso a paso de Java</h1>
+        <p class="introduccion">Sigue la entrada, el proceso y el resultado. Cada ejemplo es un programa Java completo: guárdalo como <code>Main.java</code>.</p>
+        <div class="tutoriales-grid">
+            <article class="tutorial-ejemplo"><h2>1. Saber si un número es par</h2><ol class="lista-pasos"><li><strong>Entrada</strong><span>Lee un entero.</span></li><li><strong>Proceso</strong><span>Calcula el residuo al dividirlo entre 2.</span></li><li><strong>Salida</strong><span>Indica si el residuo es cero.</span></li></ol><div class="tutorial-codigo"><h3>Java</h3><pre><code>import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner entrada = new Scanner(System.in);
+        int numero = entrada.nextInt();
+        System.out.println(numero % 2 == 0);
+        entrada.close();
+    }
+}</code></pre></div><p class="nota-codigo">Con la entrada <code>8</code>, muestra <code>true</code>.</p></article>
+            <article class="tutorial-ejemplo"><h2>2. Calcular un promedio</h2><ol class="lista-pasos"><li><strong>Entrada</strong><span>Lee dos notas decimales.</span></li><li><strong>Proceso</strong><span>Súmalas y divide entre dos.</span></li><li><strong>Salida</strong><span>Muestra el promedio.</span></li></ol><div class="tutorial-codigo"><h3>Java</h3><pre><code>import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner entrada = new Scanner(System.in);
+        double nota1 = entrada.nextDouble();
+        double nota2 = entrada.nextDouble();
+        System.out.println((nota1 + nota2) / 2);
+        entrada.close();
+    }
+}</code></pre></div><p class="nota-codigo">Con <code>8</code> y <code>10</code>, muestra <code>9.0</code>.</p></article>
+            <article class="tutorial-ejemplo"><h2>3. Sumar con un ciclo</h2><ol class="lista-pasos"><li><strong>Inicio</strong><span>Empieza en cero.</span></li><li><strong>Repetición</strong><span>Suma del 1 al 5.</span></li><li><strong>Salida</strong><span>Muestra el total.</span></li></ol><div class="tutorial-codigo"><h3>Java</h3><pre><code>public class Main {
+    public static void main(String[] args) {
+        int total = 0;
+        for (int numero = 1; numero &lt;= 5; numero++) {
+            total += numero;
+        }
+        System.out.println(total);
+    }
+}</code></pre></div><p class="nota-codigo">El resultado es <code>15</code>.</p></article>
+            <article class="tutorial-ejemplo"><h2>4. Recorrer un arreglo</h2><ol class="lista-pasos"><li><strong>Datos</strong><span>Guarda varios números.</span></li><li><strong>Recorrido</strong><span>Visita cada elemento.</span></li><li><strong>Resultado</strong><span>Acumula la suma.</span></li></ol><div class="tutorial-codigo"><h3>Java</h3><pre><code>public class Main {
+    public static void main(String[] args) {
+        int[] numeros = {4, 9, 2};
+        int total = 0;
+        for (int numero : numeros) {
+            total += numero;
+        }
+        System.out.println(total);
+    }
+}</code></pre></div><p class="nota-codigo">La suma es <code>15</code>.</p></article>
+        </div>
+        <p class="nota-codigo">Sigue con los <a href="java-ejercicios.html">ejercicios Java</a> o vuelve a los <a href="java-fundamentos.html">fundamentos de Java</a>.</p>
+    </div></section></main>
+    <footer><div class="footer-contenido"><div class="footer-contacto"><p>Tutoriales · Java</p></div><img class="footer-programacion" src="icono-programacion.svg" alt="Símbolo de programación"></div></footer>
+</body>
+</html>
